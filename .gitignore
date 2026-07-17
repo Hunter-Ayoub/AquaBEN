@@ -1,1 +1,16 @@
- 
+ # Firebase logs
+firebase-debug.log
+.firebase/
+
+# IDE
+.vscode/
+
+# Python env
+backend/.venv/
+backend/__pycache__/
+*.pyc
+
+# Node / Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
